@@ -132,7 +132,7 @@ solarnet/
 
 ### Simulação no Wokwi
 
-🔗 **[Acessar simulação no Wokwi]([https://wokwi.com/projects/465692386373022721](https://wokwi.com/projects/465753597831544833))**
+🔗 **[Acessar simulação no Wokwi](https://wokwi.com/projects/465753597831544833)**
 
 1. Acesse o link acima
 2. Clique em **▶ Start Simulation**
