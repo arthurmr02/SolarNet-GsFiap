@@ -16,7 +16,7 @@
 
 O **SolarNet** é uma solução tecnológica inteligente inspirada nos sistemas de gerenciamento energético utilizados na indústria espacial. A plataforma monitora, analisa e otimiza em tempo real a eficiência de sistemas de energia solar, trazendo para a Terra a mesma lógica de precisão usada em satélites e estações espaciais.
 
-Na indústria espacial, satélites e estações dependem inteiramente de painéis solares — e como manutenção no espaço é praticamente impossível, esses sistemas utilizam monitoramento contínuo e algoritmos de análise de desempenho. O SolarNet adapta essa abordagem para uso terrestre, permitindo que residências, empresas e cidades inteligentes identifiquem falhas, desperdícios e variações de eficiência em tempo real.
+Na indústria espacial, satélites e estações dependem inteiramente de painéis solares e como manutenção no espaço é praticamente impossível, esses sistemas utilizam monitoramento contínuo e algoritmos de análise de desempenho. O SolarNet adapta essa abordagem para uso terrestre, permitindo que residências, empresas e cidades inteligentes identifiquem falhas, desperdícios e variações de eficiência em tempo real.
 
 ---
 
